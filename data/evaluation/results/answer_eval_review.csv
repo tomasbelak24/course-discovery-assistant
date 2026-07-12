@@ -1,0 +1,171 @@
+query_id,query,language,configuration,model,status,gold_course_ids,retrieved_course_ids,answer,groundedness,correctness,coverage,clarity,notes
+q01,Chcel by som sa stať dátovým vedcom.,sk,hybrid_rewrite_rerank,qwen3:8b,answered,2-INF-150_15 | 2-AIN-137_24 | 1-DAV-201_20 | 1-DAV-202_20 | 2-PMS-116_19 | 2-PMS-142_22,2-EFM-240_24 | 2-INF-271_24 | 2-EFM-113_18 | 2-PMS-225_23 | 1-DAV-202_20,"**2-EFM-240/24 — Praktické dátové modelovanie (2)**  
+Kľúčové témy: logické dátové modely, relačné databázy, normalizácia, transformácia modelov, funkčné požiadavky.  
+Praktické dátové modelovanie sa zameriava na vytváranie a optimalizáciu logických dátových modelov, ich prevedenie do relačných databáz a aplikáciu vzorov pre efektívne správanie dát.
+
+**2-INF-271/24 — Vybrané technológie analýzy dát**  
+Kľúčové témy: Big Data, Apache Spark, Apache Kafka, Hadoop, MapReduce, Hive, Zookeeper.  
+Predmet sa zameriava na moderné prístupy k analýze veľkých množstiev dát, vrátane nástrojov ako Apache Spark a Kafka, a architektúru systémov pre spracovanie dát.
+
+**2-EFM-113/18 — Databázy a analýza dát**  
+Kľúčové témy: analýza dát, databázy, veľké množstvo dát, nástroje pre spracovanie dát.  
+Predmet poskytuje základy pre prácu s databázami a analýzu dát, vrátane využitia nástrojov pre spracovanie veľkých množstiev dát.
+
+**2-PMS-225/23 — Štatistická kvalita dát**  
+Kľúčové témy: chýbajúce dáta, nevyvážené dáta, kvalita dát, metriky, metadáta.  
+Študenti získajú základy pre kontrolu, korekciu a udržiavanie kvality dát, vrátane metód na zlepšenie kvality a základov metadát.
+
+**1-DAV-202/20 — Manažment dát**  
+Kľúčové témy: spracovanie veľkých súborov dát, nástroje na automatizáciu, cloudová infraštruktúra, reprodukovateľnosť.  
+Predmet sa zameriava na správu a spracovanie veľkých množstiev dát, vrátane použitia nástrojov ako Python, SQL a systémov na cloudové výpočty.",2,2,1,2,"Odpoved je grounded a uzitocna pre datovu pracu, ale retrieval vynechal cast hlavnych ML/statistickych predmetov pre datoveho vedca."
+q02,Chcem sa naučiť SQL a navrhovať databázy.,sk,hybrid_rewrite_rerank,qwen3:8b,answered,2-EFM-140_22 | 2-INF-500_11 | 2-AIN-155_22 | 2-EFM-240_24 | 1-DAV-202_20,2-AIN-155_22 | 2-EFM-140_22 | 2-INF-500_11 | 2-EFM-113_18 | 2-EFM-240_24,"**2-AIN-155/22 — Databázy (2)**  
+Kľúčové témy: Cost-Based Optimalizátor a indexovanie, Viacstĺpcové indexy, join a agregácie, Práca s geodátmi, Priestorové indexovanie, Pokročilé dátové štruktúry, Rekurzívne SQL, ACID, Fulltextové vyhľadávanie v SQL, NoSQL, distribuované databázy, Distrubuované počítanie (Hadoop)  
+Študent získa vedomosti o princípoch spracovania SQL dopytov v prostredí relačnej databázy, rozumie spôsobu ako plánovač transformuje logický SQL dopyt do konkrétneho plánu vykonávania a rozumie jednotlivým krokom plánu, ich obmedzeniam, výhodám a nevýhodám. Vie implementovať efektívne fulltextové vyhľadávanie v prostredí relačnej databázy ako aj v prostredí špecializovanej databázy Elasticsearch.
+
+**2-EFM-140/22 — Databázy - SQL**  
+Kľúčové témy: Úvod do databáz, databázové technológie, databázové modely, Relačný model databáz, Jazyk SQL, Relačné databázy, Užívateľské práva v SQL, Databázové API, Rozhrania pre prácu z databázami, Programovanie s SQL  
+Absolvovaním kurzu získa študent schopnosti pracovať z databázami vrátane návrhu databázového modelu, vytvorenia v bežných SQL databázach a programovania užívateľského rozhrania v python, R, C++, Matlab.
+
+**2-INF-500/11 — Databázy**  
+Kľúčové témy: Sémantika dotazov, optimalizácia dotazov, vyššie normálne formy relačných databáz, distribuované databázy, moderné trendy  
+Študent sa oboznámi so sémantikou dotazov, optimalizáciou dotazov, vyššími normálnymi formami relačných databáz, distribuovanými databázami a vybranými modernými trendmi.
+
+**2-EFM-113/18 — Databázy a analýza dát**  
+Kľúčové témy: Finančná analýza podniku, Stratégia firmy a finančné plánovanie, Prediktívna analytika a analýza zmien, Optimálna tvorba analytických modelov, Databázy a výpočtové modely pre veľké množstvo dát  
+Predmet sa zameriava na využitie databáz v kontexte analýzy dát a tvorby analytických modelov pre veľké množstvo dát.
+
+**2-EFM-240/24 — Praktické dátové modelovanie (2)**  
+Kľúčové témy: Úrovne dátových modelov, Základné princípy relačných databáz, Vzory pre dátové modelovania entít, Transformovanie logického dátového modelu do relačnej databázy, Vyššie úrovne normalizácie dátových modelov  
+Študenti získajú základné schopnosti pracovať s logickými dátovými modelmi, konkrétne: zdokonaľovať koncepčné dátové modely do logických dátových modelov, korektne transformovať model do štruktúr v relačnej databáze a aplikovať vzory pre logické dátové modely.",2,2,2,2,"Silna odpoved; retrieved predmety dobre pokryvaju SQL, databazy aj datove modelovanie."
+q05,Chcem sa venovať klasickému machine learningu.,sk,hybrid_rewrite_rerank,qwen3:8b,answered,2-INF-150_15 | 2-AIN-137_24 | 2-PMS-116_19 | 2-PMS-223_22 | 2-AIN-132_15,2-AIN-137_24 | 2-IKVa-239_22 | 2-PMS-107_15 | 2-EFM-117_12 | 2-AIN-204_10,"**2-AIN-137/24 — Štatistické metódy v umelej inteligencii**  
+Kľúčové témy: agent, prehľadávanie, CSP problém, logickí agenti, plánovanie, pravdepodobnosť, Bayesovské siete, Monte Carlo metódy, inferencia.  
+Po absolvovaní predmetu by študenti mali mať dobrý prehľad o teoretických metódach využívaných v umelej inteligencii. Mali by byť schopní používať tieto metódy v praxi, pri programovaní inteligentných systémov, mali by ich vedieť tvorivo obohatiť a využiť.
+
+**2-IKVa-239/22 — Deep Learning and Cognition**  
+Kľúčové témy: hluboké učenie, umelé neurónové siete, aplikácie v počítačovej vizualizácii, prírodnom jazyku, robotike, zosilňovanie, pozornosť, multimodálne modely.  
+Predmet prehĺbi poznatky o mechanizmoch hlubokého učenia a jeho významu pre poznávanie a umelú inteligenciu.
+
+**2-PMS-107/15 — Regresné modely**  
+Kľúčové témy: lineárne regresné modely, exponenciálna trieda rozdelení, nelineárne regresné modely.  
+Študenti si osvoja znalosti o lineárnych, zovšeobecnených lineárnych a nelineárnych regresných modeloch. Naučia sa ich tiež aplikovať na konkrétne praktické problémy.
+
+**2-EFM-117/12 — Konvexná optimalizácia**  
+Kľúčové témy: konvexná analýza, Lagrageova dualita, optimalita, konvexné úlohy, kónické úlohy, metódy vnútorného bodu.  
+Po absolvovaní predmetu budú študenti vedieť základy konvexnej analýzy, poznať teóriu Lagrageovej duality a podmienok optimality pre konvexné úlohy, poznať rôzne oblasti z praxe, v ktorých možno nájsť aplikácie konvexnej optimalizácie.
+
+**2-AIN-204/10 — Rozpoznávanie obrazcov**  
+Kľúčové témy: klasifikácia, príznakový a syntaktický popis, Bayesovská teória rozhodovania, rozdelenie nadplochy, rozhodovacie stromy, diskriminačná analýza, SVM, neurónové siete, skryté Markovove modely.  
+Absolvent bude ovládať základné metódy klasifikácie a bude vedieť hodnotiť kvalitu klasifikácie.",2,2,1,2,"Text je vecny a grounded, ale pre klasicky machine learning chyba hlavny predmet Strojove ucenie a cast vysledkov je skor okrajova."
+q07,Chcem sa venovať počítačovému videniu a rozpoznávaniu obrazu.,sk,hybrid_rewrite_rerank,qwen3:8b,answered,2-AIN-147_19 | 2-AIN-226_22 | 2-AIN-148_22 | 2-MPG-125_22 | 2-AIN-233_00,2-AIN-147_19 | 2-MPG-125_22 | 2-AIN-148_22 | 2-AIN-112_15 | 2-MPG-112_22,"**2-AIN-147/19 — Počítačové videnie**  
+Kľúčové témy: príznaky a ich extrakcia, detekcia objektov, lokálne príznaky, dynamický rozsah snímkov, vyhodnocovanie kvality obrazu, eye tracking, machine vision, sledovanie objektov  
+Absolvent bude ovládať nadstavbové techniky počítačového videnia, spracovania a rozpoznávania obrazu, ako sú extrakcia príznakov z obrazov, detekcia a klasifikácia tvárí, lokálne príznaky a ich použitie v aplikáciách.
+
+**2-MPG-125/22 — Počítačové videnie**  
+Kľúčové témy: Fourierova transformácia, význačné body v obraze, hranové filtre, matematická morfológia, segmentácia, model konečnej projektívnej kamery, epipolárna geometria, projektívna a metrická rekonštrukcia  
+Absolvent bude ovládať nadstavbové techniky počítačového videnia a spracovania obrazu, ich matematické pozadie a geometrické techniky rekonštrukcie 3D objektov.
+
+**2-AIN-148/22 — 3D videnie**  
+Kľúčové témy: jednopohľadová a dvojpohľadová geometria, epipóly, fundamentálna a esenciálna matica, rekonštrukcia scény, robustné algoritmy, nelineárna optimalizácia, detekcia 6D pozície objektov  
+Absolvent*ka sa bude orientovať v problematike viacpohľadovej geometrie, robustných a optimalizačných algoritmov v počítačovom videní.
+
+**2-AIN-112/15 — Pokročilé spracovanie obrazu**  
+Kľúčové témy: obrazové transformácie, filtrovanie, vylepšovanie obrazu, segmentácia pomocou aktívnej contúry, Houghova transformácia, Fourierova a waveletová transformácia, matematická morfológia  
+Absolvent bude ovládať pokročilé techniky spracovania obrazu, ako sú obrazové transformácie, filtrovanie, vylepšovanie obrazu a pokročilé techniky segmentácie.
+
+**2-MPG-112/22 — Kódovanie a spracovanie obrazu**  
+Kľúčové témy: diskrétna Fourierova transformácia, z-transformácia, ortogonálne transformácie, odhad spektra, zlepšovanie obrazu, rekonštrukcia obrazu, segmentácia, bezstratové a stratové kódovanie obrazu  
+Absolvent bude chápať základné princípy spracovania obrazu, čo sa týka filtrácie, segmentácie, rozpoznávania a rekonštrukcie a metódy, ktoré sa používajú na jeho kódovanie.",2,2,2,2,Velmi dobra odpoved pre pocitacove videnie; pokryva hlavne relevantne predmety aj pribuzne spracovanie obrazu.
+q09,Chcem programovať inteligentné roboty.,sk,hybrid_rewrite_rerank,qwen3:8b,answered,2-AIN-235_22 | 2-IKVa-138_18 | 2-IKV-167_00 | 2-AIN-181_24,2-AIN-235_22 | 2-IKV-167_00 | 2-IKVa-138_18,"**2-AIN-235/22 — Algoritmy umelej inteligencie v robotike**  
+Kľúčové témy: percepcia a senzorické systémy, softvérové robotické architektúry, reprezentácia a inferencia nad priestorom, navigácia a lokalizácia, pravdepodobnostné prístupy, simulácia robotických systémov, robotika a umelý život, využitie evolučných algoritmov a neurónových sietí pre robotiku, aplikácie.  
+Studujúce sa dobre orientujú v metódach umelej inteligencie využívaných v inteligentných robotických systémoch a získajú praktickú projektovú skúsenosť s programovaním reálnych a simulovaných robotických inteligentných systémov.
+
+**2-IKV-167/00 — Practical Classes in Robotics**  
+Kľúčové témy: robotic control architectures, probabilistic robotics, multi-robotic systems, evolutionary robotics, sensor systems and actuators, educational robotics, robotic competitions, entertainment robotics, servis robotics, embedded systems.  
+Študent získa základné poznatky o kontrole a programovaní robotov, spracovaní signálov z senzorov a získajú skúsenosti pri príprave a realizácii individuálneho alebo skupinového projektu s robotickými technológiami v laboratóriu.
+
+**2-IKVa-138/18 — Introduction to Robotics**  
+Kľúčové témy: akcia, aktuátory, robotické ovládanie, pohyb ramena robota, kinematika, vnímanie, senzory, spracovanie senzorových dát, kontrola, rozpoznávanie objektov, reprezentácia objektov v pamäti robota, senzoricko-motorický prístup k vnímaniu, robotické správanie.  
+Študent sa zoznámi s základnými konceptmi robotiky a získa praktické zručnosti v ovládaní robota pri jednoduchých úlohách, buď v simulovanom prostredí, alebo s fyzickým robotom.",2,2,2,2,"Odpoved je presna, jasna a retrieved predmety dobre sedia na inteligentnu robotiku."
+q10,Rád by som robil bioinformatiku.,sk,hybrid_rewrite_rerank,qwen3:8b,answered,1-BIN-301_15 | 2-INF-269_15 | 2-PMS-136_22,2-INF-269_15 | 1-BIN-301_15 | 2-AIN-505_10 | 2-AIN-251_10 | 2-AIN-252_10,"**2-INF-269/15 — Genomika**  
+Kľúčové témy: genomika, transkriptomika, proteomika, interaktomika, systémová biológia, funkčná genomika, komparatívna genomika, personalizovaná medicína, fylogenomika, metagenomika  
+Krátky opis obsahu predmetu: Predmet poskytuje prehľad o základoch genomiky a jej význame pre biomedicínsky výskum. Študenti získajú praktické skúsenosti so spracovaním celogenómových dát a poznajú experimentálne stratégie pre stanovenie sekvencií genómov.
+
+**1-BIN-301/15 — Metódy v bioinformatike**  
+Kľúčové témy: molekulárna biológia, algoritmy, strojové učenie, sekvenovanie genómov, hľadanie génov, zarovnávanie sekvencií, fylogenetické stromy, komparatívna genomika, štruktúra RNA, analýza expresie génov, štruktúra a funkcia proteínov  
+Krátky opis obsahu predmetu: Študenti získajú základné poznatky o metódach bioinformatiky a vedú ich interpretovať. Predmet sa zameriava na riešenie biologických problémov pomocou informatiky a matematického modelovania.
+
+**2-AIN-505/10 — Seminár z bioinformatiky (1)**  
+Kľúčové témy: pokroky v bioinformatike, práca s vedeckými článkami  
+Krátky opis obsahu predmetu: Študenti sa oboznámia s pokrokmi v oblasti bioinformatiky a precvičia prácu s vedeckými článkami prostredníctvom prezentácií a diskusií.
+
+**2-AIN-251/10 — Seminár z bioinformatiky (3)**  
+Kľúčové témy: pokroky v bioinformatike, práca s vedeckými článkami  
+Krátky opis obsahu predmetu: Študenti sa oboznámia s pokrokmi v oblasti bioinformatiky a precvičia prácu s vedeckými článkami prostredníctvom prezentácií a diskusií.
+
+**2-AIN-252/10 — Seminár z bioinformatiky (4)**  
+Kľúčové témy: pokroky v bioinformatike, práca s vedeckými článkami  
+Krátky opis obsahu predmetu: Študenti sa oboznámia s pokrokmi v oblasti bioinformatiky a precvičia prácu s vedeckými článkami prostredníctvom prezentácií a diskusií.",2,2,2,2,"Dobre pokryva bioinformatiku cez genomiku, metody v bioinformatike a bioinformaticke seminare."
+q17,Zaujíma ma konvexná a nelineárna optimalizácia.,sk,hybrid_rewrite_rerank,qwen3:8b,answered,2-EFM-117_12 | 2-INF-189_22 | 2-INF-190_22 | 2-MAT-311_15 | 2-EFM-139_10,2-EFM-117_12 | 2-PMS-129_22 | 2-AIN-148_22,"**2-EFM-117/12 — Konvexná optimalizácia**  
+Kľúčové témy: Úlohy konvexného programovania v štandardnom tvare, Zovšeobecnenie konvexných úloh, Kónické konvexné úlohy (SDP, SOCP), Geometria konvexných kužeľov, Teória duality pre lineárne kónické úlohy, Aplikácie kónického programovania, Kónické relaxácie, Nelineárne kónické úlohy (max-det), Metódy vnútorného bodu  
+Konvexná optimalizácia sa zameriava na teóriu a praktické aplikácie konvexných úloh. Študenti sa oboznámia s teóriou Lagrageovej duality, podmienkami optimality, kónickými úlohami a metódami vnútorného bodu. Poznajú aj modelovací systém CVX a jeho využitie v riešení praktických problémov.
+
+**2-PMS-129/22 — Stochastické optimalizačné metódy**  
+Kľúčové témy: Stručný všeobecný úvod do optimalizácie, Typy optimalizačných problémov a typy algoritmov na ich riešenie, Konštrukcia iniciálneho riešenia, Základné heuristické optimalizačné algoritmy, Adaptácia kovariančnej matice, Simulované žíhanie, Algoritmus Nelder-Mead, Genetické algoritmy, Diferenciálna evolúcia, Optimalizácia inšpirovaná kolektívnym správaním sa zvierat, Základné princípy globálnej optimalizácie s ohraničenou množinou prípustných riešení  
+Stochastické optimalizačné metódy sa zameriavajú na heuristické algoritmy využívajúce náhodné prvky. Študenti získajú prehľad o rôznych typoch optimalizačných problémov a algoritmov, ktoré sa používajú na riešenie diskrétnej optimalizácie a nekonvexných úloh spojitej optimalizácie.
+
+**2-AIN-148/22 — 3D videnie**  
+Kľúčové témy: Matematický aparát - vektorové priestory, maticové reprezentácie grúp (GL, SL, O, SO, A, E, SE), vlastnosti matíc, SVD, Jednopohľadová geometria - projekcia obrazu, vnútorné parametre kamery, transformácie obrazu, obrazy bodov a priamok, úbežníky, kalibrácia kamier, Dvojpohľadová geometria - epipóly, fundamentálna a esenciálna matica, špeciálne druhy pohybu, degenerované konfigurácie, homografie, 7-bodový algoritmus, 8-bodový algoritmus, rekonštrukcia scény, Viacpohľadová geometria - registrácia, rekonštrukcia scény, ICP, SLAM, Pokročilá nelineárna optimalizácia - Levenberg-Marquardt, bundle adjustment, Robustné algoritmy - RANSAC a jeho varianty (MLESAC, PROSAC, USAC, GC-RANSAC, MAGSAC++), kernel voting, metódy založené na mediáne, Minimálne problémy - formulácia, riešenie, automatické riešiče systémov polynomiálnych rovníc, počítačová algebra, Diferencovateľné a hybridné prístupy - deep learning, stratové funkcie, siete ekvivariantné voči permutácii vstupu, detekcia 6D pozície objektov, odhad hĺbky  
+Predmet sa zameriava na viacpohľadovú geometriu a optimalizačné algoritmy v počítačovom videní. Študenti sa oboznámia s pokročilou nelineárnej optimalizácie, robustnými algoritmami a modernými prístupmi ako je deep learning.",2,1,1,2,"Konvexna optimalizacia je pokryta dobre, ale nelinearna cast je pokryta len nepriamo; 3D videnie je pre query skor slabsie relevantne."
+q20,Zaujíma ma konkurentné a distribuované programovanie.,sk,hybrid_rewrite_rerank,qwen3:8b,answered,2-INF-179_15 | 2-INF-180_15 | 2-INF-132_15 | 2-AIN-109_22 | 2-INF-126_00,2-INF-180_15 | 2-INF-179_15 | 2-AIN-109_22 | 2-INF-132_15,"**2-INF-180/15 — Konkurentné a distribuované programovanie a systémy (2)**  
+Kľúčové témy: paralelné programovanie s procesmi, modely distribuovaných systémov, komunikácia procesov, transakčné systémy, meranie času a synchronizácia.  
+Predmet sa zameriava na princípy a praktické aplikácie paralelného a distribuovaného programovania, zahŕňa problémy dohody a ich riešenia, ako aj efektivitu riešení.
+
+**2-INF-179/15 — Konkurentné a distribuované programovanie a systémy (1)**  
+Kľúčové témy: paralelné programovanie so zdieľanou pamäťou, synchronizácia procesov, semafory, mutexy, deadlocks.  
+Predmet poskytuje základy paralelného programovania so zdieľanou pamäťou, zahŕňa praktické skúsenosti s synchronizáciou a efektivitou viacthreadových programov.
+
+**2-AIN-109/22 — Programovanie paralelných a distribuovaných systémov**  
+Kľúčové témy: algoritmy paralelných a distribuovaných systémov, logika a dokazovanie správnosti, architektúry.  
+Predmet zameriava na základy paralelného a distribuovaného programovania, zahŕňa algoritmy ako najkratšia cesta, reader-writers, triedenie a metódy dokazovania správnosti.
+
+**2-INF-132/15 — Úvod do distribuovaných algoritmov**  
+Kľúčové témy: modely distribuovaných systémov, komunikačné problémy, časová a komunikačná zložitosť, odolnosť voči chybám.  
+Predmet sa zameriava na teoretické základy distribuovaných algoritmov, zahŕňa analýzu modelov a riešenia komunikačných problémov.",2,2,2,2,Dobre pokryva konkurentne a distribuovane programovanie hlavnymi predmetmi.
+q23,Chcem navrhovať architektúru veľkých softvérových systémov.,sk,hybrid_rewrite_rerank,qwen3:8b,answered,2-AIN-140_20 | 2-INF-130_00 | 2-AIN-156_22 | 2-AIN-275_24 | 2-INF-165_00,2-AIN-275_24 | 2-AIN-140_20 | 2-AIN-156_22 | 2-AIN-149_24 | 2-AIN-150_24,"**2-AIN-275/24 — Vývoj veľkých softvérových aplikácií**  
+Kľúčové témy: viacvrstvové architektúry, Continuous Integration and Delivery, integrácia systémov, webové služby (SOAP, REST)  
+Krátky opis obsahu predmetu: Študenti sa oboznámia s viacvrstvovou architektúrou veľkých systémov, spôsobom realizácie jednotlivých vrstiev, kontinuálnym vývojom a integráciou systémov. Na cvičeniach implementujú príklady viacvrstvových systémov.
+
+**2-AIN-140/20 — Architektúry softvérových systémov**  
+Kľúčové témy: architektonické štýly, architektonické vzory, distribuované architektúry, návrhové vzory  
+Krátky opis obsahu predmetu: Študenti sa zoznámia s architektonickými štýlmi, vzormi a návrhovými vzormi, ktoré sa používajú pri návrhu softvérových systémov.
+
+**2-AIN-156/22 — Agilný vývoj softvéru v tíme**  
+Kľúčové témy: Agile development, SCRUM, UML, DevOps, refaktoring, risk manažment, softvérové metriky  
+Krátky opis obsahu predmetu: Študenti získajú praktické skúsenosti s tímovým vývojom, modelovaním systémov a manažmentom softvérových projektov.
+
+**2-AIN-149/24 — Techniky softvérovej analýzy**  
+Kľúčové témy: techniky analýzy, analytické modely, finančné informačné systémy, softvérový analytik  
+Krátky opis obsahu predmetu: Študenti získajú prehľad o technikách analýzy a ich aplikácii v reálnych systémoch, najmä v oblasti finančných systémov.
+
+**2-AIN-150/24 — Vývoj natívnych aplikácií pre Cloud**  
+Kľúčové témy: cloud aplikácie, kontajnerizácia, mikroslužby, serverless programming, data streaming, AWS  
+Krátky opis obsahu predmetu: Študenti sa naučia princípy natívnych aplikácií pre cloud, mikroslužieb, kontajnerizácie a serverless programovania v cloude.",2,2,2,2,Silna odpoved pre architekturu velkych softverovych systemov; retrieved predmety su relevantne a jasne opisane.
+q25,Zaujíma ma kryptografia a bezpečnosť.,sk,hybrid_rewrite_rerank,qwen3:8b,answered,2-INF-178_15 | 2-INF-235_15 | 2-INF-262_15 | 2-INF-223_15 | 2-MAT-231_09,2-INF-235_15 | 2-INF-262_15 | 2-INF-178_15 | 2-INF-223_15 | 1-AIN-168_22,"**2-INF-235/15 — Kryptológia (2)**  
+Kľúčové témy: formálne definície a dôkazy bezpečnosti, kryptoanalýza symetrických šifier, mriežky, bezpečné výpočty viacerých účastníkov, pokročilé kryptografické konštrukcie a protokoly  
+Absolventi predmetu budú poznať pokročilejšie kryptografické konštrukcie, budú vedieť identifikovať a využiť základné slabiny návrhu a implementácie konštrukcií na ich kryptoanalýzu. Dokážu formálne zdôvodniť bezpečnosť kryptografickej konštrukcie.
+
+**2-INF-262/15 — Bezpečnosť IT infraštruktúry**  
+Kľúčové témy: bezpečnostné zlyhania, bezpečnosť web-aplikácií, bezpečnosť RIA, riadenie prístupu, ochrana dostupnosti, bezpečné programovanie, sieťová bezpečnosť  
+Študenti budú poznať praktické problémy v oblasti bezpečnosti IT infraštruktúry, možné riešenia, ich princípy a vlastnosti, a budú schopní správne zvoliť vhodné riešenia.
+
+**2-INF-178/15 — Kryptológia (1)**  
+Kľúčové témy: symetrické šifry, asymetrické šifry, hašovacie funkcie, digitálne podpisy, heslá, schémy na zdieľanie tajomstva, kryptografické protokoly a útoky na ne  
+Absolventi predmetu budú poznať základné kryptografické konštrukcie, budú rozumieť bezpečnostným zárukam a predpokladom ich bezpečnosti. Budú schopní v praxi zvoliť vhodnú kryptografickú konštrukciu pre konkrétnu potrebu.
+
+**2-INF-223/15 — Riadenie IT bezpečnosti**  
+Kľúčové témy: ciele informačnej bezpečnosti, systém riadenia, riadenie rizík, bezpečnostná politika, kontinuita činnosti, riešenie incidentov, legislatíva a štandardy  
+Študent získa predstavu o riadení informačnej bezpečnosti v organizácii, identifikácii bezpečnostných potrieb, vyhodnotení hrozieb a opatreniach, ktoré je potrebné skoordinovať na dosiahnutie celistvej obrany.
+
+**1-AIN-168/22 — Webové aplikácie v praxi**  
+Kľúčové témy: životný cyklus webových aplikácií, informačná bezpečnosť, technológie vývoja, CMS, prevádzka a optimalizácia, SEO, web analytics, mobilné aplikácie  
+Študenti získajú skúsenosti na realizácii konkrétnych miniprojektov, kde sa zamerajú na návrh, vývoj a prevádzku webových aplikácií z pohľadu reálneho nasadenia.",2,2,2,2,"Velmi dobre pokryva kryptografiu aj sirsiu IT bezpecnost; jeden webovy predmet je doplnkovy, nie rusivy."

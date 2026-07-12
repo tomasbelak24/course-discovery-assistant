@@ -1,0 +1,10 @@
+{"query_id":"q01","query":"Chcel by som sa stať dátovým vedcom.","language":"sk","gold_course_ids":["2-INF-150_15","2-AIN-137_24","1-DAV-201_20","1-DAV-202_20","2-PMS-116_19","2-PMS-142_22"]}
+{"query_id":"q02","query":"Chcem sa naučiť SQL a navrhovať databázy.","language":"sk","gold_course_ids":["2-EFM-140_22","2-INF-500_11","2-AIN-155_22","2-EFM-240_24","1-DAV-202_20"]}
+{"query_id":"q05","query":"Chcem sa venovať klasickému machine learningu.","language":"sk","gold_course_ids":["2-INF-150_15","2-AIN-137_24","2-PMS-116_19","2-PMS-223_22","2-AIN-132_15"]}
+{"query_id":"q07","query":"Chcem sa venovať počítačovému videniu a rozpoznávaniu obrazu.","language":"sk","gold_course_ids":["2-AIN-147_19","2-AIN-226_22","2-AIN-148_22","2-MPG-125_22","2-AIN-233_00"]}
+{"query_id":"q09","query":"Chcem programovať inteligentné roboty.","language":"sk","gold_course_ids":["2-AIN-235_22","2-IKVa-138_18","2-IKV-167_00","2-AIN-181_24"]}
+{"query_id":"q10","query":"Rád by som robil bioinformatiku.","language":"sk","gold_course_ids":["1-BIN-301_15","2-INF-269_15","2-PMS-136_22"]}
+{"query_id":"q17","query":"Zaujíma ma konvexná a nelineárna optimalizácia.","language":"sk","gold_course_ids":["2-EFM-117_12","2-INF-189_22","2-INF-190_22","2-MAT-311_15","2-EFM-139_10"]}
+{"query_id":"q20","query":"Zaujíma ma konkurentné a distribuované programovanie.","language":"sk","gold_course_ids":["2-INF-179_15","2-INF-180_15","2-INF-132_15","2-AIN-109_22","2-INF-126_00"]}
+{"query_id":"q23","query":"Chcem navrhovať architektúru veľkých softvérových systémov.","language":"sk","gold_course_ids":["2-AIN-140_20","2-INF-130_00","2-AIN-156_22","2-AIN-275_24","2-INF-165_00"]}
+{"query_id":"q25","query":"Zaujíma ma kryptografia a bezpečnosť.","language":"sk","gold_course_ids":["2-INF-178_15","2-INF-235_15","2-INF-262_15","2-INF-223_15","2-MAT-231_09"]}

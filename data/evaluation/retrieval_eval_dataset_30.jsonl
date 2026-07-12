@@ -1,0 +1,30 @@
+{"query_id":"q01","query":"Chcel by som sa stať dátovým vedcom.","language":"sk","relevant_course_ids":["2-INF-150_15","2-AIN-137_24","1-DAV-201_20","1-DAV-202_20","2-PMS-116_19","2-PMS-142_22"]}
+{"query_id":"q02","query":"Chcem sa naučiť SQL a navrhovať databázy.","language":"sk","relevant_course_ids":["2-EFM-140_22","2-INF-500_11","2-AIN-155_22","2-EFM-240_24","1-DAV-202_20"]}
+{"query_id":"q03","query":"Zaujíma ma big data a technológie na analýzu veľkých dát.","language":"sk","relevant_course_ids":["2-INF-271_24","1-DAV-202_20","2-EFM-113_18","2-PMS-224_22"]}
+{"query_id":"q04","query":"Chcem pracovať s dátami v digitálnom marketingu.","language":"sk","relevant_course_ids":["2-MMN-238_23","1-DAV-202_20","2-EFM-113_18","2-PMS-224_22"]}
+{"query_id":"q05","query":"Chcem sa venovať klasickému machine learningu.","language":"sk","relevant_course_ids":["2-INF-150_15","2-AIN-137_24","2-PMS-116_19","2-PMS-223_22","2-AIN-132_15"]}
+{"query_id":"q06","query":"I want to learn deep learning.","language":"en","relevant_course_ids":["2-AIN-132_15","2-INF-188_22","2-AIN-226_22","2-IKVa-239_22"]}
+{"query_id":"q07","query":"Chcem sa venovať počítačovému videniu a rozpoznávaniu obrazu.","language":"sk","relevant_course_ids":["2-AIN-147_19","2-AIN-226_22","2-AIN-148_22","2-MPG-125_22","2-AIN-233_00"]}
+{"query_id":"q08","query":"Zaujíma ma vysvetliteľná a dôveryhodná umelá inteligencia.","language":"sk","relevant_course_ids":["2-AIN-142_25","2-AIN-137_24","2-PMS-223_22","2-AINa-137_20"]}
+{"query_id":"q09","query":"Chcem programovať inteligentné roboty.","language":"sk","relevant_course_ids":["2-AIN-235_22","2-IKVa-138_18","2-IKV-167_00","2-AIN-181_24"]}
+{"query_id":"q10","query":"Rád by som robil bioinformatiku.","language":"sk","relevant_course_ids":["1-BIN-301_15","2-INF-269_15","2-PMS-136_22"]}
+{"query_id":"q11","query":"Zaujíma ma genomika a analýza biologických dát.","language":"sk","relevant_course_ids":["2-INF-269_15","1-BIN-301_15","2-PMS-136_22","2-EFM-236_15"]}
+{"query_id":"q12","query":"Chcem sa naučiť pravdepodobnosť a štatistiku ako základ pre AI.","language":"sk","relevant_course_ids":["1-DAV-201_20","2-AIN-137_24","2-PMS-223_22","2-PMS-115_10","2-PMS-213_22"]}
+{"query_id":"q13","query":"Chcem sa venovať bayesovským metódam a probabilistic modeling.","language":"sk","relevant_course_ids":["2-PMS-213_22","2-PMS-214_22","2-PMS-223_22","2-PMS-101_22"]}
+{"query_id":"q14","query":"Zaujímajú ma časové rady a forecasting.","language":"sk","relevant_course_ids":["2-INF-191_22","2-INF-192_22","2-PMS-118_22","2-PMS-119_22"]}
+{"query_id":"q15","query":"Chcem robiť clustering, klasifikáciu a segmentáciu dát.","language":"sk","relevant_course_ids":["2-PMS-116_19","2-PMS-224_22","2-INF-150_15"]}
+{"query_id":"q16","query":"Potrebujem sa naučiť redukciu dimenzie a vizualizáciu dát.","language":"sk","relevant_course_ids":["2-PMS-142_22","2-PMS-116_19","2-PMS-224_22"]}
+{"query_id":"q17","query":"Zaujíma ma konvexná a nelineárna optimalizácia.","language":"sk","relevant_course_ids":["2-EFM-117_12","2-INF-189_22","2-INF-190_22","2-MAT-311_15","2-EFM-139_10"]}
+{"query_id":"q18","query":"Chcem riešiť ťažké optimalizačné problémy algoritmicky.","language":"sk","relevant_course_ids":["2-INF-221_15","2-AIN-205_15","2-INF-267_15","2-AIN-181_24"]}
+{"query_id":"q19","query":"Chcem sa venovať paralelným algoritmom a vysokovýkonným výpočtom.","language":"sk","relevant_course_ids":["2-INF-231_00","2-INF-122_00","2-INF-179_15","2-AIN-109_22"]}
+{"query_id":"q20","query":"Zaujíma ma konkurentné a distribuované programovanie.","language":"sk","relevant_course_ids":["2-INF-179_15","2-INF-180_15","2-INF-132_15","2-AIN-109_22","2-INF-126_00"]}
+{"query_id":"q21","query":"Chcem sa naučiť Linux a správu serverov.","language":"sk","relevant_course_ids":["2-INF-176_15","2-INF-266_15","2-INF-262_15","2-INF-183_15"]}
+{"query_id":"q22","query":"I want to build web applications.","language":"en","relevant_course_ids":["2-INF-145_15","1-AIN-168_22","2-AIN-111_24","2-AIN-224_15","2-AIN-131_24"]}
+{"query_id":"q23","query":"Chcem navrhovať architektúru veľkých softvérových systémov.","language":"sk","relevant_course_ids":["2-AIN-140_20","2-INF-130_00","2-AIN-156_22","2-AIN-275_24","2-INF-165_00"]}
+{"query_id":"q24","query":"Chcem sa naučiť agilný tímový vývoj softvéru.","language":"sk","relevant_course_ids":["2-AIN-156_22","2-AIN-133_15","2-INF-166_15","2-INF-165_00"]}
+{"query_id":"q25","query":"Zaujíma ma kryptografia a bezpečnosť.","language":"sk","relevant_course_ids":["2-INF-178_15","2-INF-235_15","2-INF-262_15","2-INF-223_15","2-MAT-231_09"]}
+{"query_id":"q26","query":"Chcem rozumieť počítačovým sieťam a bezpečnosti infraštruktúry.","language":"sk","relevant_course_ids":["2-INF-183_15","2-INF-262_15","2-INF-266_15","2-INF-223_15"]}
+{"query_id":"q27","query":"I want to study computer vision for 3D scenes.","language":"en","relevant_course_ids":["2-AIN-148_22","2-AIN-147_19","2-AIN-226_22","2-MPG-125_22"]}
+{"query_id":"q28","query":"Chcem sa zlepšiť v efektívnych algoritmoch a dátových štruktúrach.","language":"sk","relevant_course_ids":["2-INF-267_15","2-MPG-106_22","2-INF-237_00","2-INF-174_15","2-INF-155_00"]}
+{"query_id":"q29","query":"Zaujíma ma kompresia a spracovanie obrazu.","language":"sk","relevant_course_ids":["2-MPG-167_22","2-MPG-112_22","2-MPG-101_00","2-AIN-112_15"]}
+{"query_id":"q30","query":"Chcem pracovať s databázami a analyzovať firemné dáta.","language":"sk","relevant_course_ids":["2-EFM-113_18","2-EFM-140_22","2-INF-500_11","1-DAV-202_20","2-PMS-224_22"]}

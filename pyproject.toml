@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "course-assistant"
+version = "0.1.0"
+description = "AI Course Discovery Assistant for natural-language university course search."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic",
+    "requests",
+    "beautifulsoup4",
+    "pandas",
+    "python-dotenv",
+    "chromadb",
+    "sentence-transformers",
+    "fastapi",
+    "uvicorn",
+    "streamlit",
+    "langchain",
+    "langchain-core",
+    "langchain-community",
+    "langchain-chroma",
+    "langchain-huggingface",
+    "langchain-ollama",
+    "langchain-openrouter",
+    "rank-bm25"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Course Assistant logo">
+  <title>Course Assistant logo</title>
+  <desc>Minimal icon combining a speech bubble, open book, and AI network nodes.</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- speech bubble outline -->
+    <path d="M64 10C34.2 10 12 32.1 12 61.2c0 22.7 14.4 41.7 35 48.6l1.3 14.2 19.1-11.5C94.2 110.9 116 89 116 61.2 116 32.1 93.8 10 64 10Z"
+          stroke="#072A46" stroke-width="7.5"/>
+
+    <!-- open book -->
+    <path d="M30 76c13.1-1.7 25.4 3.8 34 16 8.6-12.2 20.9-17.7 34-16" stroke="#072A46" stroke-width="7.2"/>
+    <path d="M30 88c12.5-.9 24.4 3.6 34 14 9.6-10.4 21.5-14.9 34-14" stroke="#072A46" stroke-width="6.5"/>
+
+    <!-- AI / knowledge network -->
+    <path d="M64 72V43" stroke="#072A46" stroke-width="6.2"/>
+    <path d="M56 53H48c-4.5 0-6.5-2-6.5-6.5V35" stroke="#072A46" stroke-width="6.2"/>
+    <path d="M48 53v12H36" stroke="#072A46" stroke-width="6.2"/>
+    <path d="M72 53h8c4.5 0 6.5-2 6.5-6.5V35" stroke="#072A46" stroke-width="6.2"/>
+    <path d="M80 53v12h12" stroke="#072A46" stroke-width="6.2"/>
+
+    <!-- node rings -->
+    <circle cx="41.5" cy="33.5" r="7.4" stroke="#072A46" stroke-width="6.2" fill="white"/>
+    <circle cx="31.5" cy="65" r="7.4" stroke="#072A46" stroke-width="6.2" fill="white"/>
+    <circle cx="86.5" cy="33.5" r="7.4" stroke="#072A46" stroke-width="6.2" fill="white"/>
+    <circle cx="96.5" cy="65" r="7.4" stroke="#072A46" stroke-width="6.2" fill="white"/>
+  </g>
+
+  <!-- red highlight -->
+  <circle cx="64" cy="37.5" r="10" fill="#C91425"/>
+  <g fill="none" stroke="#C91425" stroke-width="5.5" stroke-linecap="round">
+    <path d="M64 20v8"/>
+    <path d="M50 26l5.5 6"/>
+    <path d="M78 26l-5.5 6"/>
+  </g>
+</svg>

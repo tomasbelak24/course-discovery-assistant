@@ -1,0 +1,2 @@
+﻿"""Course indexing package."""
+
